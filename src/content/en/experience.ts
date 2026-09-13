@@ -8,7 +8,20 @@ import type { ExperienceItem } from "../types";
 
 export const experience: ExperienceItem[] = buildExperience([
   {
-    // Lotus Capital — posição atual
+    // CNH Industrial — posição atual
+    id: "cnh-industrial",
+    role: "Analytics Engineer II",
+    bullets: [
+      "Business Intelligence and Analytics work on the CRM x DMS data integration project, supporting strategic revenue and sales dashboards for the New Holland Construction and CASE Construction dealer network in Latin America.",
+      "Bridge between business and technology: translated CNH Industrial's business rules and model for the technical implementation team, taking part in sprint ceremonies and executive project sessions.",
+      "Investigated and reconciled data for the Wholesale dashboard (factory → dealer invoicing), curating artifacts for the traceability study that compared source data (SAP) with the analytical layer (Databricks/EDS).",
+      "Mapped the corporate data architecture on Databricks (Bronze/Silver/Gold medallion layers) to diagnose discrepancies between source systems and business dashboards.",
+      "Validated the Dealer Governance Playbook with project leadership, the document that governs the relationship and communication flows with the network's dealers during the integration.",
+      "Structured technical and business onboarding across the areas connected to the CRM (Sales, Marketing, Network Development, Architecture & Integrations, Data & Innovation, Data Privacy/LGPD), plus a dedicated data-driven initiatives track with project leadership.",
+    ],
+  },
+  {
+    // Lotus Capital
     id: "lotus-capital",
     role: "Mid-level Data Analyst",
     bullets: [

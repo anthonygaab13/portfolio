@@ -32,12 +32,28 @@ export interface ExperienceMeta {
 // Pra adicionar um emprego novo: adiciona um objeto aqui (com id único) E o texto
 // traduzido correspondente (role + bullets) em content/pt/experience.ts e content/en/experience.ts.
 export const experienceMeta: ExperienceMeta[] = [
-  // Próxima posição (CNH Industrial ou Inter) entra aqui quando o contrato realmente começar.
+  {
+    id: "cnh-industrial",
+    company: "CNH Industrial",
+    startDate: "2026-08",
+    endDate: "present",
+    stack: [
+      "Microsoft Fabric",
+      "Databricks",
+      "Power BI",
+      "DAX",
+      "SQL",
+      "Python",
+      "Azure",
+      "SharePoint",
+      "Azure DevOps",
+    ],
+  },
   {
     id: "lotus-capital",
     company: "Lotus Capital",
     startDate: "2026-03",
-    endDate: "present",
+    endDate: "2026-08",
     stack: ["Microsoft Fabric", "Power BI", "DAX", "Python", "Flask", "SQL", "ETL", "Azure"],
   },
   {

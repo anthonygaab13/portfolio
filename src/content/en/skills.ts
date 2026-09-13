@@ -20,7 +20,7 @@ export const skills: SkillCategory[] = [
   {
     id: "data-engineering",
     label: "Data Engineering",
-    items: ["Apache Spark", "Delta Lake", "Data pipelines", "SQL", "Data modeling"],
+    items: ["Databricks", "Apache Spark", "Delta Lake", "Data pipelines", "SQL", "Data modeling"],
   },
   {
     id: "backend-automation",

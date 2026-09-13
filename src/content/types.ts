@@ -17,7 +17,7 @@ export interface ContactInfo {
 export interface ExperienceItem {
   id: string; // identificador único (não aparece no site) — usado para casar profile-meta.ts com pt/en
   company: string;
-  role: string; // cargo/título, ex: "Analista de Dados Pleno"
+  role: string; // cargo/título, ex: "Analytics Engineer II"
   startDate: string; // formato "AAAA-MM", ex: "2026-03"
   endDate: string | "present"; // "present" mostra "Atual" / "Present" no site
   bullets: string[]; // lista de responsabilidades/conquistas exibidas como tópicos
@@ -67,7 +67,7 @@ export interface Project {
 // Dados principais do Hero (topo do site): nome, cargo, frase de efeito, resumo, foto, CV.
 export interface Profile {
   name: string;
-  role: string; // cargo atual, ex: "Analista de Dados Pleno"
+  role: string; // cargo atual, ex: "Analytics Engineer"
   tagline: string; // linha curta com stack principal, logo abaixo do cargo
   headline: string; // frase grande de impacto no meio do Hero
   motto: string; // citação/lema pessoal (aparece em itálico com borda lateral)

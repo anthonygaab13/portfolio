@@ -34,7 +34,7 @@ Textos do site (bio, experiências, formação, skills, projetos etc.) ficam **s
 | Nome, cargo, frase de impacto, resumo, lema (Hero) | `src/content/pt/profile.ts` (e `src/content/en/profile.ts` pra versão em inglês) |
 | Email, telefone, LinkedIn, GitHub | `src/content/shared/profile-meta.ts` (campo `contactBase`, vale pros dois idiomas) |
 | Foto de perfil | Substitua o arquivo `public/images/avatar.jpg` (mesmo nome) |
-| Currículo em PDF | Coloque o arquivo em `public/cv/` com o nome referenciado em `cvUrl` (`profile.ts`) |
+| Currículo em PDF | Edite os textos em `cv-source/content.mjs` (PT e EN) e rode `node cv-source/build.mjs`; ele regenera os PDFs em `public/cv/` usando o Chrome/Edge do próprio Windows |
 | Experiências profissionais | Empresa/datas/stack em `src/content/shared/profile-meta.ts` (`experienceMeta`); cargo/bullets em `src/content/pt/experience.ts` e `src/content/en/experience.ts` |
 | Formação acadêmica | Instituição/datas em `profile-meta.ts` (`educationMeta`); curso em `src/content/pt/education.ts` e `en/education.ts` |
 | Competências (skills) e idiomas falados | `src/content/pt/skills.ts` e `src/content/en/skills.ts` |

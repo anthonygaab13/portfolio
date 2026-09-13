@@ -9,7 +9,20 @@ import type { ExperienceItem } from "../types";
 
 export const experience: ExperienceItem[] = buildExperience([
   {
-    // Lotus Capital — posição atual
+    // CNH Industrial — posição atual
+    id: "cnh-industrial",
+    role: "Analytics Engineer II",
+    bullets: [
+      "Atuação em Business Intelligence e Analytics no projeto de integração de dados CRM x DMS, apoiando a construção de dashboards estratégicos de faturamento e vendas para a rede de concessionários New Holland Construction e CASE Construction na América Latina.",
+      "Ponte entre negócio e tecnologia: tradução das regras e do modelo de negócio da CNH Industrial para a equipe de implementação técnica, com participação em cerimônias de sprint e sessões executivas do projeto.",
+      "Investigação e reconciliação de dados do dashboard de Wholesale (faturamento fábrica → concessionária), com curadoria de artefatos para o estudo de rastreabilidade entre a origem (SAP) e a camada analítica (Databricks/EDS).",
+      "Mapeamento da arquitetura de dados corporativa sobre Databricks, em arquitetura medallion (Bronze/Silver/Gold), para diagnosticar divergências entre sistemas de origem e dashboards de negócio.",
+      "Validação, junto à liderança, do Playbook de Governança de Concessionários, que rege o relacionamento e os fluxos de comunicação com os dealers da rede durante a integração.",
+      "Onboarding técnico e de negócio nas frentes conectadas ao CRM (Vendas, Marketing, Desenvolvimento de Rede, Arquitetura & Integrações, Data & Innovation, LGPD) e participação em frente própria de iniciativas data-driven junto à liderança do projeto.",
+    ],
+  },
+  {
+    // Lotus Capital
     id: "lotus-capital",
     role: "Analista de Dados Pleno",
     bullets: [

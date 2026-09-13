@@ -42,3 +42,6 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# HTML intermediário gerado por cv-source/build.mjs
+/cv-source/.tmp
