@@ -9,6 +9,7 @@ import { GithubIcon } from "@/components/icons/GithubIcon";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { Project } from "@/content/types";
+import { cn } from "@/lib/utils";
 
 export function ProjectCard({
   project,
@@ -22,7 +23,7 @@ export function ProjectCard({
   viewDemoLabel: string;
 }) {
   return (
-    <Card className={project.featured ? "sm:col-span-2" : undefined}>
+    <Card className={cn("rounded-2xl border-gradient ring-0", project.featured && "sm:col-span-2")}>
       {project.imageSrc && (
         <div className="relative aspect-video w-full overflow-hidden bg-muted">
           <Image

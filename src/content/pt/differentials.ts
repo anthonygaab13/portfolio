@@ -1,31 +1,43 @@
-// Cards da seção "Diferenciais" (o que destaca o profissional), em português.
-// Pra adicionar um card novo, basta adicionar um objeto ao array abaixo (id único).
+// Cards da seção "O que eu faço" (antes "Diferenciais"), em português.
+// Os 5 pilares vêm do resumo do LinkedIn. "icon" escolhe o ícone do card
+// (opções: pipeline, chart, shield, bot, bridge — mapeadas em components/sections/Differentials.tsx).
 
 import type { DifferentialItem } from "../types";
 
 export const differentials: DifferentialItem[] = [
   {
-    id: "analysis-engineering",
-    title: "Análise + Engenharia",
+    id: "analytics-engineering",
+    icon: "pipeline",
+    title: "Engenharia de analytics",
     description:
-      "Combino análise de dados, modelagem e construção de pipelines para entregar soluções completas, não só relatórios.",
+      "Pipelines de ETL, modelagem dimensional e arquitetura medallion no Microsoft Fabric; consultas e análises em lakehouse Databricks.",
+  },
+  {
+    id: "bi-decision",
+    icon: "chart",
+    title: "BI para decisão",
+    description:
+      "Dashboards estratégicos em Power BI (DAX), com metas, atingimento YTD e scorecards executivos aprovados pela diretoria.",
+  },
+  {
+    id: "data-quality",
+    icon: "shield",
+    title: "Qualidade e governança",
+    description:
+      "Validação de regras de negócio e KPIs, testes de aceite (UAT), investigação de divergências com SQL, catálogo e linhagem de dados.",
   },
   {
     id: "automation",
-    title: "Automação com impacto",
+    icon: "bot",
+    title: "Automação",
     description:
-      "Uso Python e automação para reduzir trabalho manual e acelerar a entrega de indicadores confiáveis.",
+      "Python (Flask, APIs, pyodbc), Power Automate e IA generativa para eliminar trabalho manual e entregar dados confiáveis.",
   },
   {
-    id: "ai-applied",
-    title: "IA aplicada a dados",
+    id: "bridge",
+    icon: "bridge",
+    title: "Ponte entre negócio e tecnologia",
     description:
-      "Aplico IA generativa e assistentes de código no dia a dia para acelerar análise, documentação e desenvolvimento.",
-  },
-  {
-    id: "autonomy",
-    title: "Atuação autônoma",
-    description:
-      "Trabalho como prestador de serviço, o que exige comunicação clara, entregas independentes e responsabilidade pelo resultado.",
+      "Tradução de regras de negócio para times técnicos e apresentação de resultados à liderança.",
   },
 ];

@@ -18,7 +18,7 @@ export const pt = {
   lang: "pt-BR",
   contact,
   name: "Anthony Gabriel",
-  title: "Analytics Engineer",
+  title: "Analista de Dados & BI",
   labels: {
     summary: "Resumo",
     professionalSkills: "Habilidades profissionais",
@@ -29,10 +29,10 @@ export const pt = {
     present: "Atual",
   },
   summary:
-    "Profissional de Business Intelligence e Analytics Engineering com experiência nos setores financeiro e industrial, construindo plataformas de dados de ponta a ponta, da modelagem no data warehouse à entrega do indicador. Na CNH Industrial, atua como elo entre as áreas de negócio e a equipe de implementação técnica no projeto de integração de dados CRM x DMS, apoiando dashboards estratégicos de faturamento e vendas para a rede de concessionários da América Latina sobre Databricks em arquitetura medallion. Antes, no mercado financeiro, desenvolveu sobre o Microsoft Fabric pipelines de ETL, modelagem dimensional, dashboards em Power BI (DAX) e uma aplicação de analytics própria em Python (Flask). Está aprofundando conhecimento em Engenharia de Dados para evoluir de análise para construção de infraestrutura de dados. Formado em Análise e Desenvolvimento de Sistemas pela PUC Minas, atua na interseção entre dados, tecnologia e negócio.",
+    "Analista de Dados e BI que transforma regra de negócio em indicador confiável, do dado de origem ao dashboard que apoia a decisão. Trabalha com Power BI (DAX), SQL, Python, Databricks e Microsoft Fabric, com experiência em mercado financeiro, indústria, construção civil e cooperativa de crédito. Na CNH, como Analista de Dados II no projeto de integração de dados CRM x DMS, é o elo entre as áreas de negócio e o time de implementação, responsável pela validação de dados e indicadores dos dashboards de vendas e faturamento da rede de concessionárias da América Latina. Antes, no mercado financeiro, construiu sobre o Microsoft Fabric pipelines de ETL, modelagem dimensional, dashboards em Power BI e uma plataforma de analytics própria em Python (Flask). Formado em Análise e Desenvolvimento de Sistemas pela PUC Minas e técnico em TI pelo SENAI.",
   professionalSkills: [
     "Business Intelligence & Analytics Engineering",
-    "Engenharia de Dados & Modelagem",
+    "Qualidade e Governança de Dados",
     "Ponte entre Negócio e Tecnologia",
     "Automação de Processos",
     "Tradução de Regras de Negócio em Métricas",
@@ -40,15 +40,15 @@ export const pt = {
   technicalSkills: [
     {
       label: "Dados & BI",
-      items: "Microsoft Fabric, Power BI, DAX, Analytics Engineering, Modelagem Dimensional, Arquitetura Medallion, ETL",
+      items: "Power BI, DAX, SQL, Databricks, Unity Catalog, Microsoft Fabric, Modelagem Dimensional, Arquitetura Medallion, ETL",
     },
     {
-      label: "Engenharia de Dados",
-      items: "Databricks, Apache Spark, Delta Lake, Pipelines de Dados, Modelagem de Dados",
+      label: "Qualidade & Governança",
+      items: "Validação de regras de negócio e KPIs, UAT, Catálogo e linhagem de dados, Auditoria DAX, Documentação funcional",
     },
     {
       label: "Automação & Backend",
-      items: "Python, Flask, pyodbc, SQL, SQL Server, MySQL, APIs REST",
+      items: "Python, Flask, pyodbc, Power Automate, APIs REST, SQL Server, MySQL",
     },
     {
       label: "Ferramentas & Cloud",
@@ -58,20 +58,22 @@ export const pt = {
   ],
   experience: [
     {
-      company: "CNH Industrial",
-      role: "Analytics Engineer II",
+      company: "CNH",
+      role: "Analista de Dados II",
       period: "Ago 2026 – Atual",
       bullets: [
-        "BI e Analytics no projeto de integração de dados CRM x DMS, apoiando dashboards estratégicos de faturamento e vendas para a rede de concessionários New Holland Construction e CASE Construction na América Latina",
-        "Ponte entre negócio e tecnologia, traduzindo regras e modelo de negócio para a equipe de implementação, com participação em cerimônias de sprint e sessões executivas do projeto",
-        "Investigação e reconciliação de dados do dashboard de Wholesale (fábrica → concessionária) no estudo de rastreabilidade entre a origem (SAP) e a camada analítica (Databricks/EDS)",
-        "Mapeamento da arquitetura de dados corporativa sobre Databricks (medallion Bronze/Silver/Gold) para diagnóstico de divergências entre sistemas de origem e dashboards",
-        "Validação do Playbook de Governança de Concessionários com a liderança e onboarding nas frentes conectadas ao CRM (Vendas, Marketing, Rede, Arquitetura & Integrações, Data & Innovation, LGPD)",
+        "Elo entre as áreas de negócio e a parceira de implementação no projeto de integração CRM x DMS, com dashboards de vendas e faturamento para a rede New Holland Construction e CASE Construction na América Latina",
+        "Validação de regras de negócio, KPIs e documentação funcional dos dashboards de Pré-Vendas, Wholesale e Retail, com testes de aceite (UAT) e participação em sprints (Azure DevOps)",
+        "Investigação de divergências com SQL no Databricks (medallion, Unity Catalog), incluindo o estudo de rastreabilidade entre a origem (SAP) e o dashboard de Wholesale",
+        "Mapeamento de arquitetura, catálogo e linhagem da origem ao KPI; auditoria do modelo e das medidas DAX",
+        "Sustentação dos fluxos de leads no Power Automate e administração de workspaces do Power BI",
+        "Validação do Playbook de Governança das 10+ concessionárias da rede, backlog da próxima fase e apresentações executivas à diretoria",
+        "Painel de acompanhamento em Python integrado às APIs do Azure DevOps, Outlook e SharePoint",
       ],
     },
     {
       company: "Lotus Capital",
-      role: "Data Analyst | Pleno",
+      role: "Analista de Dados II",
       period: "Mar 2026 – Ago 2026",
       bullets: [
         "Plataforma de analytics própria em Python (Flask) consumindo Microsoft Fabric via SQL, com dashboards de AuC, NNM, captação, churn e NPS",
@@ -84,7 +86,7 @@ export const pt = {
     },
     {
       company: "Grupo Loyalty",
-      role: "Reports and Dashboard Analyst | Junior",
+      role: "Analista de Relatórios e Dashboards",
       period: "Set 2025 – Mar 2026",
       bullets: [
         "Atuação em BI e Automação de Dados, evoluindo dashboards estratégicos para RH, Marketing e Operações",
@@ -146,7 +148,7 @@ export const pt = {
   ],
   additional: [
     "Idiomas: Português (Nativo), Inglês (Intermediário), Espanhol (Básico)",
-    "Foco atual: aprofundamento em Engenharia de Dados (Databricks, Apache Spark, Delta Lake, arquitetura de pipelines) e IA aplicada a dados",
+    "Portfólio: anthonygabriel.vercel.app",
   ],
 };
 
@@ -154,7 +156,7 @@ export const en = {
   lang: "en",
   contact,
   name: "Anthony Gabriel",
-  title: "Analytics Engineer",
+  title: "Data & BI Analyst",
   labels: {
     summary: "Summary",
     professionalSkills: "Professional skills",
@@ -165,10 +167,10 @@ export const en = {
     present: "Present",
   },
   summary:
-    "Business Intelligence and Analytics Engineering professional with experience in the financial and industrial sectors, building end-to-end data platforms, from data warehouse modeling to delivering the final metric. At CNH Industrial, acts as the bridge between business areas and the technical implementation team on the CRM x DMS data integration project, supporting strategic revenue and sales dashboards for the Latin America dealer network on Databricks with a medallion architecture. Previously, in the financial market, built ETL pipelines, dimensional models, Power BI (DAX) dashboards and an in-house analytics application in Python (Flask) on top of Microsoft Fabric. Currently deepening Data Engineering skills to move from analysis into building data infrastructure. Holds a degree in Systems Analysis and Development from PUC Minas and works at the intersection of data, technology and business.",
+    "Data and BI Analyst who turns business rules into metrics people can trust, from source data to the dashboard behind the decision. Works with Power BI (DAX), SQL, Python, Databricks and Microsoft Fabric, with experience in financial services, manufacturing, construction and a credit cooperative. At CNH, as Data Analyst II on the CRM x DMS data integration project, is the link between business areas and the implementation team, owning data and KPI validation for the sales and revenue dashboards of the Latin America dealer network. Previously, in financial services, built ETL pipelines, dimensional models, Power BI dashboards and an in-house analytics platform in Python (Flask) on Microsoft Fabric. Holds a degree in Systems Analysis and Development from PUC Minas and an IT technical degree from SENAI.",
   professionalSkills: [
     "Business Intelligence & Analytics Engineering",
-    "Data Engineering & Modeling",
+    "Data Quality & Governance",
     "Bridge between Business and Technology",
     "Process Automation",
     "Translating Business Rules into Metrics",
@@ -176,15 +178,15 @@ export const en = {
   technicalSkills: [
     {
       label: "Data & BI",
-      items: "Microsoft Fabric, Power BI, DAX, Analytics Engineering, Dimensional Modeling, Medallion Architecture, ETL",
+      items: "Power BI, DAX, SQL, Databricks, Unity Catalog, Microsoft Fabric, Dimensional Modeling, Medallion Architecture, ETL",
     },
     {
-      label: "Data Engineering",
-      items: "Databricks, Apache Spark, Delta Lake, Data Pipelines, Data Modeling",
+      label: "Quality & Governance",
+      items: "Business rule and KPI validation, UAT, Data catalog and lineage, DAX auditing, Functional documentation",
     },
     {
       label: "Automation & Backend",
-      items: "Python, Flask, pyodbc, SQL, SQL Server, MySQL, REST APIs",
+      items: "Python, Flask, pyodbc, Power Automate, REST APIs, SQL Server, MySQL",
     },
     {
       label: "Tools & Cloud",
@@ -194,20 +196,22 @@ export const en = {
   ],
   experience: [
     {
-      company: "CNH Industrial",
-      role: "Analytics Engineer II",
+      company: "CNH",
+      role: "Data Analyst II",
       period: "Aug 2026 – Present",
       bullets: [
-        "BI and Analytics on the CRM x DMS data integration project, supporting strategic revenue and sales dashboards for the New Holland Construction and CASE Construction dealer network in Latin America",
-        "Bridge between business and technology, translating business rules and model for the implementation team, with participation in sprint ceremonies and executive project sessions",
-        "Data investigation and reconciliation for the Wholesale dashboard (factory → dealer) in the traceability study between source (SAP) and the analytical layer (Databricks/EDS)",
-        "Mapping of the corporate data architecture on Databricks (Bronze/Silver/Gold medallion) to diagnose discrepancies between source systems and dashboards",
-        "Validation of the Dealer Governance Playbook with leadership and onboarding across the areas connected to the CRM (Sales, Marketing, Network, Architecture & Integrations, Data & Innovation, Data Privacy)",
+        "Link between business areas and the implementation partner on the CRM x DMS integration project, building sales and revenue dashboards for the New Holland Construction and CASE Construction dealer network in Latin America",
+        "Validation of business rules, KPIs and functional documentation for the Pre-Sales, Wholesale and Retail dashboards, with UAT and sprint ceremonies (Azure DevOps)",
+        "SQL investigation of discrepancies on Databricks (medallion, Unity Catalog), including the traceability study between source (SAP) and the Wholesale dashboard",
+        "Mapping of architecture, data catalog and lineage from source to KPI; audit of the model and its DAX measures",
+        "Maintenance of lead distribution flows in Power Automate and Power BI workspace administration",
+        "Validation of the Governance Playbook for the 10+ dealers in the network, next-phase backlog and executive presentations to the board",
+        "Python tracking dashboard integrated with the Azure DevOps, Outlook and SharePoint APIs",
       ],
     },
     {
       company: "Lotus Capital",
-      role: "Mid-level Data Analyst",
+      role: "Data Analyst II",
       period: "Mar 2026 – Aug 2026",
       bullets: [
         "In-house analytics platform in Python (Flask) consuming Microsoft Fabric via SQL, with AuC, NNM, acquisition, churn and NPS dashboards",
@@ -220,7 +224,7 @@ export const en = {
     },
     {
       company: "Grupo Loyalty",
-      role: "Reports and Dashboard Analyst | Junior",
+      role: "Reports and Dashboard Analyst",
       period: "Sep 2025 – Mar 2026",
       bullets: [
         "BI and Data Automation work, evolving strategic dashboards for HR, Marketing and Operations",
@@ -282,6 +286,6 @@ export const en = {
   ],
   additional: [
     "Languages: Portuguese (Native), English (Intermediate), Spanish (Basic)",
-    "Current focus: deepening Data Engineering (Databricks, Apache Spark, Delta Lake, pipeline architecture) and AI applied to data",
+    "Portfolio: anthonygabriel.vercel.app",
   ],
 };

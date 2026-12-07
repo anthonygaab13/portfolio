@@ -34,19 +34,18 @@ export interface ExperienceMeta {
 export const experienceMeta: ExperienceMeta[] = [
   {
     id: "cnh-industrial",
-    company: "CNH Industrial",
+    company: "CNH",
     startDate: "2026-08",
     endDate: "present",
     stack: [
-      "Microsoft Fabric",
-      "Databricks",
+      "Azure Databricks",
       "Power BI",
       "DAX",
       "SQL",
       "Python",
-      "Azure",
-      "SharePoint",
+      "Power Automate",
       "Azure DevOps",
+      "SharePoint",
     ],
   },
   {
@@ -61,7 +60,7 @@ export const experienceMeta: ExperienceMeta[] = [
     company: "Grupo Loyalty",
     startDate: "2025-09",
     endDate: "2026-03",
-    stack: ["Power BI", "Python", "SQL", "AWS", "Google Sheets", "Excel"],
+    stack: ["Power BI", "Python", "SQL", "AWS", "Google Sheets", "Excel", "APIs"],
   },
   {
     id: "sicoob",
@@ -89,7 +88,7 @@ export const experienceMeta: ExperienceMeta[] = [
     company: "MRV&CO",
     startDate: "2021-12",
     endDate: "2023-01",
-    stack: [],
+    stack: ["Excel"],
   },
 ];
 

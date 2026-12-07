@@ -11,6 +11,7 @@ import type { EducationItem, ExperienceItem, Project } from "../types";
 export interface TranslatedExperience {
   id: string;
   role: string;
+  summary?: string;
   bullets: string[];
 }
 
@@ -20,7 +21,7 @@ export function buildExperience(translated: TranslatedExperience[]): ExperienceI
     if (!t) {
       throw new Error(`Missing translated experience for id "${meta.id}"`);
     }
-    return { ...meta, role: t.role, bullets: t.bullets };
+    return { ...meta, role: t.role, summary: t.summary, bullets: t.bullets };
   });
 }
 

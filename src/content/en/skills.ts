@@ -5,37 +5,33 @@ import type { LanguageProficiency, SkillCategory } from "../types";
 export const skills: SkillCategory[] = [
   {
     id: "data-bi",
-    label: "Data & BI",
-    items: [
-      "Microsoft Fabric",
-      "Power BI",
-      "DAX",
-      "Analytics Engineering",
-      "Dimensional Modeling",
-      "Medallion Architecture",
-      "ETL",
-      "KPIs & Metrics",
-    ],
+    label: "BI & Visualization",
+    items: ["Power BI", "DAX", "Dimensional Modeling", "KPIs & Targets", "Executive scorecards", "Excel"],
   },
   {
     id: "data-engineering",
-    label: "Data Engineering",
-    items: ["Databricks", "Apache Spark", "Delta Lake", "Data pipelines", "SQL", "Data modeling"],
+    label: "Data & Lakehouse",
+    items: ["SQL", "Databricks", "Unity Catalog", "Microsoft Fabric", "Medallion Architecture", "ETL", "Delta Lake"],
+  },
+  {
+    id: "quality",
+    label: "Quality & Governance",
+    items: ["Business rules", "UAT", "Data catalog", "Lineage", "DAX auditing", "Functional docs"],
   },
   {
     id: "backend-automation",
-    label: "Automation & Backend",
-    items: ["Python", "Flask", "pyodbc", "SQL Server", "MySQL", "REST APIs", "OAuth2"],
+    label: "Automation",
+    items: ["Python", "Flask", "pyodbc", "Power Automate", "REST APIs", "Web scraping"],
   },
   {
     id: "tools-cloud",
-    label: "Tools & Cloud",
-    items: ["Azure", "Azure DevOps", "Microsoft Graph API", "AWS", "Git", "Vercel"],
+    label: "Cloud & Tools",
+    items: ["Azure", "Azure DevOps", "SharePoint", "Microsoft Graph API", "AWS", "Git"],
   },
   {
     id: "ai",
     label: "Applied AI",
-    items: ["Azure OpenAI", "Claude", "MCP", "AI applied to data"],
+    items: ["Generative AI", "Azure OpenAI", "Claude", "MCP"],
   },
 ];
 

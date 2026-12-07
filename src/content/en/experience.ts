@@ -1,4 +1,4 @@
-// Texto (cargo + bullets) de cada experiência, em inglês.
+// Texto (cargo, resumo e bullets) de cada experiência, em inglês.
 // Empresa, datas e stack ficam em src/content/shared/profile-meta.ts (experienceMeta),
 // casadas pelo "id". Ao adicionar um emprego novo em pt/experience.ts, adicione aqui também
 // (mesmo id, texto em inglês).
@@ -8,76 +8,78 @@ import type { ExperienceItem } from "../types";
 
 export const experience: ExperienceItem[] = buildExperience([
   {
-    // CNH Industrial — posição atual
     id: "cnh-industrial",
-    role: "Analytics Engineer II",
+    role: "Data Analyst II",
+    summary:
+      "Providing BI and Analytics services to CNH on the CRM x DMS data integration project. Link between the company's business areas and the technical implementation partner, building strategic sales and revenue dashboards for the New Holland Construction and CASE Construction dealer network in Latin America.",
     bullets: [
-      "Business Intelligence and Analytics work on the CRM x DMS data integration project, supporting strategic revenue and sales dashboards for the New Holland Construction and CASE Construction dealer network in Latin America.",
-      "Bridge between business and technology: translated CNH Industrial's business rules and model for the technical implementation team, taking part in sprint ceremonies and executive project sessions.",
-      "Investigated and reconciled data for the Wholesale dashboard (factory → dealer invoicing), curating artifacts for the traceability study that compared source data (SAP) with the analytical layer (Databricks/EDS).",
-      "Mapped the corporate data architecture on Databricks (Bronze/Silver/Gold medallion layers) to diagnose discrepancies between source systems and business dashboards.",
-      "Validated the Dealer Governance Playbook with project leadership, the document that governs the relationship and communication flows with the network's dealers during the integration.",
-      "Structured technical and business onboarding across the areas connected to the CRM (Sales, Marketing, Network Development, Architecture & Integrations, Data & Innovation, Data Privacy/LGPD), plus a dedicated data-driven initiatives track with project leadership.",
+      "Translate business rules and the business model for the implementation team, taking an active part in sprint ceremonies (Azure DevOps) and executive project sessions.",
+      "Validate business rules, KPIs and functional documentation for the Pre-Sales (leads), Wholesale and Retail dashboards, including user acceptance testing (UAT).",
+      "Investigate discrepancies and data quality with SQL on Databricks (Bronze/Silver/Gold medallion, Unity Catalog), including the traceability study comparing source data (SAP) with the Wholesale dashboard's analytical layer.",
+      "Mapped the data architecture, data catalog and lineage from source to KPI; audited the model and its DAX measures.",
+      "Maintain the Power Automate flows that distribute leads to dealers and administer Power BI workspaces.",
+      "Formally validated, with leadership, the Dealer Governance Playbook that governs the relationship with the 10+ dealers in the integration.",
+      "Consolidated the backlog and the BI proposal for the next phase, presenting results to the board.",
+      "Built a Python tracking dashboard integrated with the Azure DevOps, Outlook and SharePoint APIs, developed with generative AI support.",
     ],
   },
   {
-    // Lotus Capital
     id: "lotus-capital",
-    role: "Mid-level Data Analyst",
+    role: "Data Analyst II",
+    summary:
+      "BI and Analytics Engineering in financial services, covering the whole data chain (data warehouse modeling, ETL pipelines, dashboards and analytics apps) for the Investments, Sales, Insurance and FX desks.",
     bullets: [
-      "Built and maintained an in-house analytics platform in Python (Flask), consuming Microsoft Fabric via SQL and rendering interactive dashboards with AuC, NNM, acquisition, churn, account activation and NPS metrics.",
-      "Modeled and structured data on Microsoft Fabric using medallion architecture (ingestion → processing → consumption), standardizing wealth management business rules.",
-      "Built strategic Power BI dashboards (DAX), including FX & Commission, Banking and sales acceleration program models, with targets, YTD attainment and executive scorecards.",
-      "Automated pipelines and queries in Python (pyodbc + Azure AD authentication), with automatic report exports and scheduled emails.",
-      "Defined business rules and critical metrics (net churn, external vs. base acquisition, product mix, cohort and activation).",
-      "Ran strategic infrastructure capacity analyses (Microsoft Fabric / Azure) and evaluated corporate AI adoption.",
+      "In-house analytics platform in Python (Flask), consuming Microsoft Fabric via SQL and rendering interactive dashboards (Chart.js) with AuC, NNM, inflows, churn, account activation and NPS.",
+      "Data modeling on Microsoft Fabric with a medallion architecture (ingestion, processing, consumption), standardizing wealth management rules across teams.",
+      "Strategic Power BI (DAX) dashboards for FX & Commission, Banking and sales acceleration programs, with targets, YTD attainment and executive scorecards approved by the board.",
+      "Python automation of pipelines and queries (pyodbc + Azure AD), with automatic report exports and scheduled emails.",
+      "Defined critical metrics (net churn, external vs. base inflows, product mix, cohort and activation), bridging business and data engineering.",
+      "Infrastructure capacity (Fabric / Azure) and corporate AI adoption studies, with architecture and cost recommendations for leadership.",
     ],
   },
   {
-    // Grupo Loyalty
     id: "grupo-loyalty",
-    role: "Reports and Dashboard Analyst | Junior",
+    role: "Reports and Dashboard Analyst",
+    summary: "BI and data automation, evolving strategic dashboards for HR, Marketing and Operations.",
     bullets: [
-      "Structured and improved Power BI indicators for HR, Marketing and Operations, standardizing business rules and data modeling.",
-      "Built Python automations to collect data from affiliates and external platforms, integrating via APIs and web scraping.",
-      "Automatically consolidated data into structured Google Sheets bases, reducing reliance on manual processes.",
-      "Cleaned, validated and organized datasets before they were published in reports.",
+      "Structured Power BI indicators, organizing business rules and data models to standardize performance analysis.",
+      "Python automation collecting affiliate and external platform data through APIs and web scraping.",
+      "Automatic consolidation into structured datasets (Google Sheets), cutting manual work.",
+      "Cleaned and validated datasets before they reached reports.",
     ],
   },
   {
-    // Sicoob Central Crediminas
     id: "sicoob",
     role: "Software Development Intern",
+    summary: "Maintenance and improvement of the cooperative's legacy internal management systems.",
     bullets: [
-      "Analyzed legacy web applications, mapping business rules and proposing structural improvements.",
-      "Optimized routines and scripts, improving startup performance and execution of critical features.",
-      "Wrote and optimized SQL queries in MySQL, improving execution time and efficiency.",
+      "Reverse-engineered legacy web applications to map business rules and propose structural improvements.",
+      "Optimized routines and scripts, improving startup time and critical features.",
+      "Wrote and tuned SQL queries in MySQL, reducing execution time.",
       "Supported integration between the application and the database.",
     ],
   },
   {
-    // MRV&CO — Data & Analytics Assistant
     id: "mrv-data-analytics",
     role: "Data & Analytics Assistant",
+    summary: "Analytical queries, reporting and support for regional teams in the Land Acquisition & Permitting area.",
     bullets: [
-      "Wrote SQL queries against the corporate database to serve regional requests.",
-      "Built Power BI dashboards to track construction industry indicators.",
-      "Identified and automated manual data consolidation processes.",
-      "Provided technical support interpreting and validating data from internal systems.",
+      "SQL queries against the corporate database for regional requests.",
+      "Power BI dashboards with construction industry indicators.",
+      "Automated manual data consolidation processes.",
+      "Go-to person for interpreting and validating internal system data.",
     ],
   },
   {
-    // MRV&CO — Process Assistant
     id: "mrv-process",
     role: "Process Assistant",
     bullets: [
       "Managed contracts, permits and legal documents in SAP.",
-      "Built Excel spreadsheets with advanced formulas (VLOOKUP, IF, filters, consolidations) for contract data.",
-      "Registered and updated vendor records in corporate systems.",
+      "Excel spreadsheets with advanced formulas (VLOOKUP, IF, filters, consolidations) for contract data.",
+      "Process tracking reports and presentations.",
     ],
   },
   {
-    // MRV&CO — General Office Assistant (sem bullets — primeira posição, sem destaques técnicos)
     id: "mrv-office",
     role: "General Office Assistant",
     bullets: [],

@@ -1,30 +1,40 @@
-// Cards da seção "Diferenciais", em inglês. Equivalente a content/pt/differentials.ts.
+// Cards da seção "What I do", em inglês. Equivalente a content/pt/differentials.ts.
 
 import type { DifferentialItem } from "../types";
 
 export const differentials: DifferentialItem[] = [
   {
-    id: "analysis-engineering",
-    title: "Analysis + Engineering",
+    id: "analytics-engineering",
+    icon: "pipeline",
+    title: "Analytics engineering",
     description:
-      "I combine data analysis, modeling and pipeline building to deliver complete solutions, not just reports.",
+      "ETL pipelines, dimensional modeling and medallion architecture on Microsoft Fabric; queries and analysis on the Databricks lakehouse.",
+  },
+  {
+    id: "bi-decision",
+    icon: "chart",
+    title: "BI for decisions",
+    description:
+      "Strategic Power BI (DAX) dashboards with targets, YTD attainment and executive scorecards approved by the board.",
+  },
+  {
+    id: "data-quality",
+    icon: "shield",
+    title: "Data quality and governance",
+    description:
+      "Business rule and KPI validation, user acceptance testing (UAT), SQL investigation of discrepancies, data catalog and lineage.",
   },
   {
     id: "automation",
-    title: "Automation with impact",
+    icon: "bot",
+    title: "Automation",
     description:
-      "I use Python and automation to cut manual work and speed up delivery of reliable metrics.",
+      "Python (Flask, APIs, pyodbc), Power Automate and generative AI to remove manual work and deliver reliable data.",
   },
   {
-    id: "ai-applied",
-    title: "AI applied to data",
-    description:
-      "I use generative AI and coding assistants daily to speed up analysis, documentation and development.",
-  },
-  {
-    id: "autonomy",
-    title: "Independent delivery",
-    description:
-      "I work as an independent contractor, which requires clear communication, self-managed delivery and full ownership of outcomes.",
+    id: "bridge",
+    icon: "bridge",
+    title: "Business to tech bridge",
+    description: "Translating business rules for technical teams and presenting results to leadership.",
   },
 ];

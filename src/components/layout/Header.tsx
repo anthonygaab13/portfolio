@@ -15,16 +15,16 @@ export async function Header({ locale }: { locale: Locale }) {
   // (definido em components/sections/*.tsx). Pra adicionar/remover item de menu, mexa aqui.
   const navItems = [
     { href: "#about", label: t.nav.about },
-    { href: "#experience", label: t.nav.experience },
-    { href: "#skills", label: t.nav.skills },
     { href: "#differentials", label: t.nav.differentials },
+    { href: "#experience", label: t.nav.experience },
     { href: "#projects", label: t.nav.projects },
+    { href: "#skills", label: t.nav.skills },
     { href: "#contact", label: t.nav.contact },
   ];
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-md">
-      <div className="mx-auto flex h-16 w-full max-w-4xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a href="#about" className="font-mono text-sm font-semibold tracking-tight">
           {dict.profile.name}
         </a>

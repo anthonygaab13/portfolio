@@ -6,15 +6,22 @@ import type { Profile } from "../types";
 
 export const profile: Profile = {
   name: "Anthony Gabriel",
-  role: "Analytics Engineer",
-  tagline: "Microsoft Fabric • Databricks • Power BI • Python • SQL | Analytics Engineering & Data Engineering",
-  headline: "Reliable data and solid pipelines for faster business decisions.",
+  role: "Data & BI Analyst",
+  tagline: "Power BI (DAX) • SQL • Python • Databricks • Microsoft Fabric • Power Automate",
+  headline: "I turn business rules into metrics people can trust, from source data to the dashboard behind the decision.",
   motto:
-    "I combine analysis, automation and data engineering to turn scattered information into clear, traceable decisions.",
-  focusAreas: ["Data", "BI", "Automation", "Data Engineering"],
+    "Analytics engineering, BI and automation in one place: fewer manual spreadsheets, more numbers leadership can rely on.",
+  focusAreas: ["BI", "Analytics Engineering", "Data Quality", "Automation"],
   location: "Belo Horizonte, Brazil",
+  currentStatus: "Now: Data Analyst II at CNH, CRM x DMS integration",
   summary:
-    "Analytics Engineer working independently, with Business Intelligence experience in the financial and industrial sectors: end-to-end data platforms, medallion architecture (Microsoft Fabric and Databricks), ETL pipelines and strategic dashboards. Currently at CNH Industrial, bridging business areas and data engineering on the CRM x DMS integration project for the Latin America dealer network. Still deepening my Data Engineering skills to move from analysis into building data infrastructure.",
+    "I work with Power BI (DAX), SQL, Python, Databricks and Microsoft Fabric, with experience in financial services, manufacturing, construction and a credit cooperative. I currently provide services to CNH on the CRM x DMS data integration project, which connects the factory to its Latin America dealer network, acting as the link between business areas and the implementation team and owning data and KPI validation.",
+  stats: [
+    { value: "5", label: "years in corporate roles" },
+    { value: "5", label: "companies" },
+    { value: "4", label: "industries: finance, manufacturing, construction, co-op" },
+    { value: "10+", label: "dealers in the CNH integration" },
+  ],
   avatarSrc,
   cvUrl: "/cv/Anthony_Gabriel_CV_EN.pdf",
 };

@@ -21,7 +21,7 @@ export async function Footer({ locale }: { locale: Locale }) {
 
   return (
     <footer className="border-t border-border/60">
-      <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-4 px-4 py-8 sm:px-6 md:flex-row md:justify-between lg:px-8">
+      <div className="mx-auto flex w-full max-w-5xl flex-col items-center gap-4 px-4 py-8 sm:px-6 md:flex-row md:justify-between lg:px-8">
         <p className="text-sm text-muted-foreground">
           © {year} {dict.profile.name}
         </p>

@@ -14,7 +14,7 @@ export async function Projects({ locale }: { locale: Locale }) {
 
   return (
     <SectionContainer id="projects">
-      <SectionHeading eyebrow="06" title={t.nav.projects} />
+      <SectionHeading eyebrow="03" title={t.nav.projects} description={t.projectsDescription} />
       {dict.projects.length === 0 ? (
         <p className="text-sm text-muted-foreground">{t.projectsEmpty}</p>
       ) : (

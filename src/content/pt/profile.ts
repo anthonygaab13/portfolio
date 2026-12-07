@@ -7,15 +7,22 @@ import type { Profile } from "../types";
 
 export const profile: Profile = {
   name: "Anthony Gabriel",
-  role: "Analytics Engineer", // cargo atual, aparece logo abaixo do nome
-  tagline: "Microsoft Fabric • Databricks • Power BI • Python • SQL | Analytics Engineering & Data Engineering", // linha de stack, abaixo do cargo
-  headline: "Dados confiáveis e pipelines sólidos para decisões de negócio mais rápidas.", // frase grande de impacto
+  role: "Analista de Dados & BI", // cargo/título, aparece logo abaixo do nome
+  tagline: "Power BI (DAX) • SQL • Python • Databricks • Microsoft Fabric • Power Automate", // linha de stack
+  headline: "Transformo regra de negócio em indicador confiável, do dado de origem ao dashboard que apoia a decisão.",
   motto:
-    "Uno análise, automação e engenharia de dados para transformar informação dispersa em decisões claras e rastreáveis.", // citação em itálico
-  focusAreas: ["Dados", "BI", "Automação", "Engenharia de Dados"], // badges de área de foco
+    "Analytics engineering, BI e automação no mesmo lugar: menos planilha manual, mais número em que a diretoria confia.",
+  focusAreas: ["BI", "Analytics Engineering", "Qualidade de Dados", "Automação"],
   location: "Belo Horizonte, Brasil",
+  currentStatus: "Hoje: Analista de Dados II na CNH, integração CRM x DMS",
   summary:
-    "Analytics Engineer atuando de forma autônoma, com experiência em Business Intelligence nos setores financeiro e industrial: plataformas de dados end-to-end, arquitetura medallion (Microsoft Fabric e Databricks), pipelines de ETL e dashboards estratégicos. Hoje na CNH Industrial, como elo entre as áreas de negócio e a engenharia de dados no projeto de integração CRM x DMS da rede de concessionários da América Latina. Aprofundando conhecimento em Engenharia de Dados para evoluir de análise para construção de infraestrutura de dados.", // parágrafo de resumo
+    "Trabalho com Power BI (DAX), SQL, Python, Databricks e Microsoft Fabric, com experiência em mercado financeiro, indústria, construção civil e cooperativa de crédito. Hoje presto serviço à CNH no projeto de integração de dados CRM x DMS, que conecta a fábrica à rede de concessionárias na América Latina, como elo entre as áreas de negócio e o time de implementação e responsável pela validação de dados e indicadores.",
+  stats: [
+    { value: "5", label: "anos de carreira corporativa" },
+    { value: "5", label: "empresas" },
+    { value: "4", label: "setores: financeiro, indústria, construção e cooperativa" },
+    { value: "10+", label: "concessionárias na integração CNH" },
+  ],
   avatarSrc,
   cvUrl: "/cv/Anthony_Gabriel_CV_PT.pdf",
 };

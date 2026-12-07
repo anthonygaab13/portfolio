@@ -8,48 +8,45 @@ import type { LanguageProficiency, SkillCategory } from "../types";
 export const skills: SkillCategory[] = [
   {
     id: "data-bi",
-    label: "Dados & BI",
-    items: [
-      "Microsoft Fabric",
-      "Power BI",
-      "DAX",
-      "Analytics Engineering",
-      "Modelagem Dimensional",
-      "Arquitetura Medallion",
-      "ETL",
-      "KPIs & Métricas",
-    ],
+    label: "BI & Visualização",
+    items: ["Power BI", "DAX", "Modelagem Dimensional", "KPIs & Metas", "Scorecards executivos", "Excel"],
   },
   {
     id: "data-engineering",
-    label: "Engenharia de Dados",
+    label: "Dados & Lakehouse",
     items: [
-      "Databricks",
-      "Apache Spark",
-      "Delta Lake",
-      "Pipelines de dados",
       "SQL",
-      "Modelagem de dados",
+      "Databricks",
+      "Unity Catalog",
+      "Microsoft Fabric",
+      "Arquitetura Medallion",
+      "ETL",
+      "Delta Lake",
     ],
   },
   {
+    id: "quality",
+    label: "Qualidade & Governança",
+    items: ["Regras de negócio", "UAT", "Catálogo de dados", "Linhagem", "Auditoria DAX", "Documentação funcional"],
+  },
+  {
     id: "backend-automation",
-    label: "Automação & Backend",
-    items: ["Python", "Flask", "pyodbc", "SQL Server", "MySQL", "APIs REST", "OAuth2"],
+    label: "Automação",
+    items: ["Python", "Flask", "pyodbc", "Power Automate", "APIs REST", "Web scraping"],
   },
   {
     id: "tools-cloud",
-    label: "Ferramentas & Cloud",
-    items: ["Azure", "Azure DevOps", "Microsoft Graph API", "AWS", "Git", "Vercel"],
+    label: "Cloud & Ferramentas",
+    items: ["Azure", "Azure DevOps", "SharePoint", "Microsoft Graph API", "AWS", "Git"],
   },
   {
     id: "ai",
     label: "IA Aplicada",
-    items: ["Azure OpenAI", "Claude", "MCP", "IA aplicada a dados"],
+    items: ["IA generativa", "Azure OpenAI", "Claude", "MCP"],
   },
 ];
 
-// Idiomas falados, exibidos junto da seção de Skills.
+// Idiomas falados, exibidos junto da seção de Formação.
 export const languages: LanguageProficiency[] = [
   { language: "Português", level: "Nativo" },
   { language: "Inglês", level: "Intermediário" },

@@ -20,6 +20,7 @@ export interface ExperienceItem {
   role: string; // cargo/título, ex: "Analytics Engineer II"
   startDate: string; // formato "AAAA-MM", ex: "2026-03"
   endDate: string | "present"; // "present" mostra "Atual" / "Present" no site
+  summary?: string; // parágrafo curto de contexto antes dos bullets
   bullets: string[]; // lista de responsabilidades/conquistas exibidas como tópicos
   stack?: string[]; // tecnologias usadas nessa posição (badges pequenas)
 }
@@ -74,6 +75,8 @@ export interface Profile {
   focusAreas: string[]; // badges de área de foco (ex: "Dados", "BI", "Engenharia de Dados")
   location: string;
   summary: string; // parágrafo de resumo profissional
+  currentStatus: string; // linha curta "Hoje: ..." mostrada no selo do Hero
+  stats: { value: string; label: string }[]; // números de destaque abaixo do Hero
   avatarSrc: string; // caminho da foto de perfil (dentro de public/images)
   cvUrl: string; // caminho do PDF do currículo (dentro de public/cv) usado no botão "Baixar CV"
 }
@@ -81,6 +84,7 @@ export interface Profile {
 // Cada card da seção "Diferenciais" (o que destaca o profissional).
 export interface DifferentialItem {
   id: string;
+  icon: "pipeline" | "chart" | "shield" | "bot" | "bridge"; // ícone do card (mapeado em Differentials.tsx)
   title: string;
   description: string;
 }
