@@ -37,7 +37,9 @@ export function proxy(request: NextRequest) {
   return NextResponse.redirect(url);
 }
 
-// Define em quais rotas esse proxy roda: tudo, exceto arquivos estáticos/API/imagens.
+// Define em quais rotas esse proxy roda: tudo, exceto API, arquivos internos do Next e
+// qualquer arquivo com extensão (ex: /og-pt.png, /cv/*.pdf, /favicon.ico) — sem isso, a
+// imagem de pré-visualização do LinkedIn era redirecionada pra /pt/og-pt.png e dava 404.
 export const config = {
-  matcher: ["/((?!api|_next/static|_next/image|images|cv|favicon.ico).*)"],
+  matcher: ["/((?!api|_next/static|_next/image|.*\\..*).*)"],
 };
