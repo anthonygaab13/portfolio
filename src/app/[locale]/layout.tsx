@@ -39,11 +39,33 @@ export async function generateMetadata({
   const locale: Locale = isLocale(rawLocale) ? rawLocale : "pt";
   const dict = await getDictionary(locale);
 
+  // Imagem de pré-visualização (og:image) usada pelo LinkedIn, WhatsApp etc. quando o link é
+  // compartilhado. Arquivos em public/og-pt.png e public/og-en.png (1200x627).
+  const title = `${dict.profile.name} · ${dict.profile.role}`;
+  const image = { url: `/og-${locale}.png`, width: 1200, height: 627, alt: title };
+
   return {
-    title: `${dict.profile.name} · ${dict.profile.role}`,
+    metadataBase: new URL("https://anthonygabriel.vercel.app"),
+    title,
     description: dict.profile.summary,
     alternates: {
+      canonical: `/${locale}`,
       languages: { pt: "/pt", en: "/en" },
+    },
+    openGraph: {
+      type: "website",
+      url: `/${locale}`,
+      title,
+      description: dict.profile.headline,
+      siteName: dict.profile.name,
+      locale: locale === "pt" ? "pt_BR" : "en_US",
+      images: [image],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: dict.profile.headline,
+      images: [image.url],
     },
   };
 }
